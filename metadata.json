@@ -1,0 +1,6 @@
+{
+  "name": "San Clemente Alquileres",
+  "description": "Plataforma PWA de alquileres turísticos y fijos en San Clemente del Tuyú con disponibilidad en vivo, seña online en $ ARS y U$D y panel de gestión en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
